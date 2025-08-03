@@ -1,13 +1,22 @@
-"use client"
+"use client";
 
-import { Instagram, Facebook, Twitter, MapPin, Phone, Clock } from "lucide-react"
+import { Instagram, Facebook, MapPin, Phone, Clock } from "lucide-react";
+import { FaXTwitter } from "react-icons/fa6";
 
 export function Footer() {
   const socialLinks = [
-    { icon: Instagram, href: "#", label: "Instagram" },
-    { icon: Facebook, href: "#", label: "Facebook" },
-    { icon: Twitter, href: "#", label: "Twitter" },
-  ]
+    {
+      icon: Instagram,
+      href: "https://www.instagram.com/dripburgerske/",
+      label: "Instagram",
+    },
+    {
+      icon: Facebook,
+      href: "https://www.facebook.com/p/Dripburgerske-100088419044098/",
+      label: "Facebook",
+    },
+    { icon: FaXTwitter, href: "#", label: "Twitter" },
+  ];
 
   const quickLinks = [
     { name: "Menu", href: "#menu" },
@@ -15,7 +24,7 @@ export function Footer() {
     { name: "About Us", href: "#about" },
     { name: "Contact", href: "#contact" },
     { name: "Careers", href: "#careers" },
-  ]
+  ];
 
   return (
     <footer className="bg-gray-900 text-white py-12 sm:py-16">
@@ -23,9 +32,12 @@ export function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="text-center sm:text-left">
-            <h3 className="text-2xl sm:text-3xl font-black text-orange-500 mb-4">DRIP BURGERS</h3>
+            <h3 className="text-2xl sm:text-3xl font-black text-orange-500 mb-4">
+              DRIP BURGERS
+            </h3>
             <p className="text-gray-300 font-medium leading-relaxed mb-6 text-sm sm:text-base">
-              Where every bite is a flavor explosion. Join the drip revolution and taste the difference.
+              Where every bite is a flavor explosion. Join the drip revolution
+              and taste the difference.
             </p>
             <div className="flex justify-center sm:justify-start space-x-4">
               {socialLinks.map((social, index) => (
@@ -43,7 +55,9 @@ export function Footer() {
 
           {/* Quick Links */}
           <div className="text-center sm:text-left">
-            <h4 className="text-lg sm:text-xl font-bold mb-4 sm:mb-6">Quick Links</h4>
+            <h4 className="text-lg sm:text-xl font-bold mb-4 sm:mb-6">
+              Quick Links
+            </h4>
             <ul className="space-y-2 sm:space-y-3">
               {quickLinks.map((link, index) => (
                 <li key={index}>
@@ -60,28 +74,45 @@ export function Footer() {
 
           {/* Contact Info */}
           <div className="text-center sm:text-left">
-            <h4 className="text-lg sm:text-xl font-bold mb-4 sm:mb-6">Contact Info</h4>
+            <h4 className="text-lg sm:text-xl font-bold mb-4 sm:mb-6">
+              Contact Info
+            </h4>
             <div className="space-y-3 sm:space-y-4">
               <div className="flex items-center justify-center sm:justify-start">
-                <MapPin className="text-orange-500 mr-3 flex-shrink-0" size={18} />
+                <MapPin
+                  className="text-orange-500 mr-3 flex-shrink-0"
+                  size={18}
+                />
                 <span className="text-gray-300 font-medium text-sm sm:text-base">
                   Multiple Locations Across Nairobi
                 </span>
               </div>
               <div className="flex items-center justify-center sm:justify-start">
-                <Phone className="text-orange-500 mr-3 flex-shrink-0" size={18} />
-                <span className="text-gray-300 font-medium text-sm sm:text-base">See Locations for Numbers</span>
+                <Phone
+                  className="text-orange-500 mr-3 flex-shrink-0"
+                  size={18}
+                />
+                <span className="text-gray-300 font-medium text-sm sm:text-base">
+                  See Locations for Numbers
+                </span>
               </div>
               <div className="flex items-center justify-center sm:justify-start">
-                <Clock className="text-orange-500 mr-3 flex-shrink-0" size={18} />
-                <span className="text-gray-300 font-medium text-sm sm:text-base">Mon-Sun: 11AM - 11PM</span>
+                <Clock
+                  className="text-orange-500 mr-3 flex-shrink-0"
+                  size={18}
+                />
+                <span className="text-gray-300 font-medium text-sm sm:text-base">
+                  Mon-Sun: 11AM - 11PM
+                </span>
               </div>
             </div>
           </div>
 
           {/* Newsletter */}
           <div className="text-center sm:text-left">
-            <h4 className="text-lg sm:text-xl font-bold mb-4 sm:mb-6">Stay in the Loop</h4>
+            <h4 className="text-lg sm:text-xl font-bold mb-4 sm:mb-6">
+              Stay in the Loop
+            </h4>
             <p className="text-gray-300 font-medium mb-4 text-sm sm:text-base">
               Get the latest drip updates and exclusive offers!
             </p>
@@ -100,10 +131,11 @@ export function Footer() {
 
         <div className="border-t border-gray-800 mt-8 sm:mt-12 pt-6 sm:pt-8 text-center">
           <p className="text-gray-400 font-medium text-sm sm:text-base">
-            © 2024 Drip Burgers. All rights reserved. Made with ❤️ and lots of sauce.
+            © 2024 Drip Burgers. All rights reserved. Made with ❤️ and lots of
+            sauce.
           </p>
         </div>
       </div>
     </footer>
-  )
+  );
 }

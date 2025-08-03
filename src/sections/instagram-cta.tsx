@@ -9,66 +9,20 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Instagram, Camera, Heart } from "lucide-react";
+import { Instagram, Camera } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 interface InstagramCTAProps {
   handle: string;
+  instagramPosts: {
+    id: number;
+    image: string;
+    caption: string;
+  }[];
 }
 
-export function InstagramCTA({ handle }: InstagramCTAProps) {
-  const instagramPosts = [
-    {
-      id: 1,
-      image: "/placeholder.svg?height=300&width=300&text=Flamin+Stack+Post",
-      caption: "The Flamin' Stack hits different! 🔥🍔",
-      likes: 1247,
-    },
-    {
-      id: 2,
-      image: "/placeholder.svg?height=300&width=300&text=BBQ+Beast+Post",
-      caption: "BBQ Beast mode activated 💪",
-      likes: 892,
-    },
-    {
-      id: 3,
-      image: "/placeholder.svg?height=300&width=300&text=Chicken+Drip+Post",
-      caption: "Crispy Chicken Drip never disappoints ✨",
-      likes: 1156,
-    },
-    {
-      id: 4,
-      image: "/placeholder.svg?height=300&width=300&text=Veggie+Supreme+Post",
-      caption: "Plant-based but still got that drip 🌱",
-      likes: 743,
-    },
-    {
-      id: 5,
-      image: "/placeholder.svg?height=300&width=300&text=Sauce+Drip+Post",
-      caption: "That sauce drip though... 🤤",
-      likes: 2103,
-    },
-    {
-      id: 6,
-      image: "/placeholder.svg?height=300&width=300&text=Behind+Scenes+Post",
-      caption: "Behind the scenes magic ✨👨‍🍳",
-      likes: 567,
-    },
-    {
-      id: 7,
-      image: "/placeholder.svg?height=300&width=300&text=Customer+Love+Post",
-      caption: "Customer love makes our day! ❤️",
-      likes: 1834,
-    },
-    {
-      id: 8,
-      image:
-        "/placeholder.svg?height=300&width=300&text=Fresh+Ingredients+Post",
-      caption: "Fresh ingredients, fresh flavors 🌿",
-      likes: 923,
-    },
-  ];
-
+export function InstagramCTA({ handle, instagramPosts }: InstagramCTAProps) {
   return (
     <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-br from-orange-50 to-red-50">
       <div className="container mx-auto px-4">
@@ -84,16 +38,25 @@ export function InstagramCTA({ handle }: InstagramCTAProps) {
             <Button
               size="lg"
               className="bg-gradient-to-r from-orange-500 to-red-500 hover:from-orange-600 hover:to-red-600 text-white font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 rounded-full shadow-xl hover:scale-105 transition-all duration-300 w-full sm:w-auto"
+              asChild
             >
-              <Instagram className="mr-2" size={20} />
-              Follow {handle}
+              <Link
+                rel="noopener noreferrer"
+                target="_blank"
+                href={"https://www.instagram.com/dripburgerske/"}
+              >
+                <Instagram size={20} />
+                Follow {handle}
+              </Link>
             </Button>
 
             <div className="flex items-center text-gray-600 font-medium text-sm sm:text-base text-center">
               <Camera className="mr-2 flex-shrink-0" size={18} />
               <span>
                 Tag us with{" "}
-                <span className="font-bold text-orange-600">#DripBurgers</span>{" "}
+                <span className="font-bold text-orange-600">
+                  #DripBurgerske
+                </span>{" "}
                 to get featured!
               </span>
             </div>
@@ -109,38 +72,22 @@ export function InstagramCTA({ handle }: InstagramCTAProps) {
           className="w-full"
         >
           <CarouselContent className="-ml-2 sm:-ml-4">
-            {instagramPosts.map((post, index) => (
+            {instagramPosts.map((post) => (
               <CarouselItem
                 key={post.id}
                 className="pl-2 sm:pl-4 basis-1/2 md:basis-1/3 lg:basis-1/6"
               >
-                <Card className="overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 border-2 border-orange-100 bg-white">
-                  <div className="aspect-square relative">
+                <Card className="py-0 overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 border-2 border-orange-100 bg-white">
+                  <div className="aspect-9/16 relative">
                     <Image
                       fill
                       src={post.image || "/placeholder.svg"}
-                      alt={`Instagram post ${post.id}`}
+                      alt={post.caption}
                       className="w-full h-full object-cover"
                     />
 
                     {/* Overlay */}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300" />
-
-                    {/* Hover Content */}
-                    <div className="absolute bottom-0 left-0 right-0 p-3 text-white transform translate-y-full hover:translate-y-0 transition-transform duration-300">
-                      <div className="flex items-center mb-1">
-                        <Heart
-                          className="text-red-400 fill-current mr-1"
-                          size={14}
-                        />
-                        <span className="font-bold text-xs">
-                          {post.likes.toLocaleString()}
-                        </span>
-                      </div>
-                      <p className="text-xs font-medium line-clamp-2">
-                        {post.caption}
-                      </p>
-                    </div>
                   </div>
                 </Card>
               </CarouselItem>

@@ -31,7 +31,10 @@ export default function DripBurgersPage() {
 
       <GalleryGrid images={gallery.images} />
 
-      <InstagramCTA handle={instagram.handle} />
+      <InstagramCTA
+        handle={instagram.handle}
+        instagramPosts={instagram.posts}
+      />
 
       <Footer />
     </div>

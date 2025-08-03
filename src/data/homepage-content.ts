@@ -183,18 +183,18 @@ export const homepageContent = {
     titleHighlight: "Gallery",
     subtitle: "Every burger is a work of art",
     images: [
-      "/placeholder.svg?height=400&width=300&text=Gallery+1",
-      "/placeholder.svg?height=300&width=400&text=Gallery+2",
-      "/placeholder.svg?height=500&width=300&text=Gallery+3",
-      "/placeholder.svg?height=300&width=300&text=Gallery+4",
-      "/placeholder.svg?height=400&width=400&text=Gallery+5",
-      "/placeholder.svg?height=350&width=300&text=Gallery+6",
-      "/placeholder.svg?height=300&width=350&text=Gallery+7",
-      "/placeholder.svg?height=450&width=300&text=Gallery+8",
-      "/placeholder.svg?height=400&width=350&text=Gallery+9",
-      "/placeholder.svg?height=350&width=400&text=Gallery+10",
-      "/placeholder.svg?height=500&width=350&text=Gallery+11",
-      "/placeholder.svg?height=300&width=300&text=Gallery+12",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754250966/chocolate_milkshake.jpg",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754251122/gallery-2.jpg",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754251181/gallery_3.jpg",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754251181/gallery_3.jpg",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754251346/gallery_5.jpg",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754251421/oreo.jpg",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754251660/gallery-7.jpg",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754251740/gallery-8.jpg",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754251791/gallery-10.jpg",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754251905/gallery_9.jpg",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754251988/gallery-11.jpg",
+      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754252119/gallery-12.jpg",
     ],
   },
 
@@ -209,52 +209,39 @@ export const homepageContent = {
     posts: [
       {
         id: 1,
-        image: "/placeholder.svg?height=300&width=300&text=Flamin+Stack+Post",
+        image:
+          "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754253262/instagram-1.jpg",
         caption: "The Flamin' Stack hits different! 🔥🍔",
-        likes: 1247,
       },
       {
         id: 2,
-        image: "/placeholder.svg?height=300&width=300&text=BBQ+Beast+Post",
+        image:
+          "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754254072/instagram-2.jpg",
         caption: "BBQ Beast mode activated 💪",
-        likes: 892,
       },
       {
         id: 3,
-        image: "/placeholder.svg?height=300&width=300&text=Chicken+Drip+Post",
+        image:
+          "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754254138/instagram-3.jpg",
         caption: "Crispy Chicken Drip never disappoints ✨",
-        likes: 1156,
       },
       {
         id: 4,
-        image: "/placeholder.svg?height=300&width=300&text=Veggie+Supreme+Post",
+        image:
+          "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754254377/instagram-4.jpg",
         caption: "Plant-based but still got that drip 🌱",
-        likes: 743,
       },
       {
         id: 5,
-        image: "/placeholder.svg?height=300&width=300&text=Sauce+Drip+Post",
+        image:
+          "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754254482/instagram-5.jpg",
         caption: "That sauce drip though... 🤤",
-        likes: 2103,
       },
       {
         id: 6,
-        image: "/placeholder.svg?height=300&width=300&text=Behind+Scenes+Post",
-        caption: "Behind the scenes magic ✨👨‍🍳",
-        likes: 567,
-      },
-      {
-        id: 7,
-        image: "/placeholder.svg?height=300&width=300&text=Customer+Love+Post",
-        caption: "Customer love makes our day! ❤️",
-        likes: 1834,
-      },
-      {
-        id: 8,
         image:
-          "/placeholder.svg?height=300&width=300&text=Fresh+Ingredients+Post",
-        caption: "Fresh ingredients, fresh flavors 🌿",
-        likes: 923,
+          "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754254571/instagram-6.jpg",
+        caption: "Behind the scenes magic ✨👨‍🍳",
       },
     ],
     ctaText: {

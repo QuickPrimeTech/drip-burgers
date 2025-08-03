@@ -1,9 +1,7 @@
 "use client";
-
 import Image from "next/image";
 import { useState } from "react";
 import Link from "next/link";
-import { Button } from "@/components/ui/button";
 
 interface GalleryGridProps {
   images: string[];
@@ -77,14 +75,14 @@ export function GalleryGrid({ images }: GalleryGridProps) {
         </div>
 
         {/* View Full Gallery Button */}
-        <Button className="mt-12 text-center" asChild>
+        <button className="block mx-auto mt-12 text-center">
           <Link
             href="/gallery"
             className="inline-block px-6 py-3 text-white bg-orange-500 hover:bg-orange-600 rounded-full text-lg font-semibold transition-all"
           >
             View Full Gallery
           </Link>
-        </Button>
+        </button>
       </div>
     </section>
   );
