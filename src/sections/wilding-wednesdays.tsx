@@ -132,7 +132,7 @@ export function WildingWednesdays() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {locations.map((location, index) => (
               <div key={index}>
-                <Card className="backdrop-blur-sm shadow-2xl border-0 hover:scale-105 transition-all duration-300">
+                <Card className="backdrop-blur-sm h-full shadow-2xl border-0 hover:scale-105 transition-all duration-300">
                   <CardContent className="p-4 sm:p-6">
                     <h4 className="text-lg sm:text-xl font-black text-card-foreground mb-3">
                       {location.name}
@@ -178,6 +178,7 @@ export function WildingWednesdays() {
                     <Button
                       size="sm"
                       className="w-full mt-4 font-bold rounded-full"
+                      asChild
                     >
                       <Link href={`tel:${location.phone}`}>Call & Order</Link>
                     </Button>
