@@ -8,6 +8,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { DialogTitle } from "@radix-ui/react-dialog";
 import { FaXTwitter } from "react-icons/fa6";
+import Image from "next/image";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -38,7 +39,15 @@ export function Navbar() {
                 transition={{ duration: 0.2 }}
                 className="text-2xl sm:text-3xl font-black text-orange-500"
               >
-                🍔
+                <div className="relative size-12 rounded-full overflow-hidden">
+                  <Image
+                    fill
+                    src={
+                      "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754285311/logo.jpg"
+                    }
+                    alt="Drip Burgers Logo"
+                  />
+                </div>
               </motion.div>
               <span className="text-lg sm:text-2xl font-black text-gray-900">
                 DRIP <span className="text-orange-500">BURGERS</span>
@@ -108,7 +117,15 @@ export function Navbar() {
                     transition={{ duration: 0.4 }}
                     className="flex items-center space-x-2"
                   >
-                    <span className="text-2xl">🍔</span>
+                    <div className="relative size-12 rounded-full overflow-hidden">
+                      <Image
+                        fill
+                        src={
+                          "https://res.cloudinary.com/quick-prime-tech/image/upload/v1754285311/logo.jpg"
+                        }
+                        alt="Drip Burgers Logo"
+                      />
+                    </div>
                     <DialogTitle className="text-xl font-black text-gray-900">
                       DRIP <span className="text-orange-500">BURGERS</span>
                     </DialogTitle>

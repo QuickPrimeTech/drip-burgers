@@ -10,7 +10,6 @@ import {
 } from "@/components/ui/carousel";
 import { Star } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import Image from "next/image";
 
 interface Testimonial {
   name: string;

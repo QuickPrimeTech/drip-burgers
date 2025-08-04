@@ -8,16 +8,10 @@ import { homepageContent } from "@/data/homepage-content";
 interface HeroSectionProps {
   title: string;
   subtitle: string;
-  image: string;
   ctaText: string;
 }
 
-export function HeroSection({
-  title,
-  subtitle,
-  image,
-  ctaText,
-}: HeroSectionProps) {
+export function HeroSection({ title, subtitle, ctaText }: HeroSectionProps) {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const heroImages = homepageContent.hero.heroImages;
 

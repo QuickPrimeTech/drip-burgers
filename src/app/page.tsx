@@ -19,7 +19,6 @@ export default function DripBurgersPage() {
       <HeroSection
         title={hero.title}
         subtitle={hero.subtitle}
-        image={hero.image}
         ctaText={hero.ctaText}
       />
 
